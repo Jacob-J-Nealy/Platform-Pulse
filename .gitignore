@@ -1,0 +1,21 @@
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build Output
+target/
+build/
+dist/
+bin/
+
+# Logs
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
